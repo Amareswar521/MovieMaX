@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MovieMax</title>
+    <link rel="stylesheet" href="MovieMax.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <h1 class="logo">Movie<span>MaX</span></h1>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#explore">Explore</a></li>
+                <li><a href="#Login">Login</a></li>
+                <li><a href="#About">About Us</a></li>
+                <li><a href="#contact-us">Contact Us</a></li>
+            </ul>
+            <a href="profile.html" id="profile">
+            <img src="images/Avatar-Profile-Vector-PNG.png" width="30px" height="40px">
+        
+            </a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home">
+            <h1>Welcome to Movie<span>MaX</span></h1>
+            <p></p>
+        </section>
+       
+
+        <section id="Login">
+            <form action="form.php" method="post">
+                <fieldset class="login-details">
+                    <legend>Login</legend>
+
+                    Username:
+                    <input type="text" class="Username" id="username" name="username" placeholder="Ex:Ak@521" required>
+                    <br>
+
+                    Password:
+                    <input type="password" class="password" id="password" name="password" placeholder="******" required>
+                    <br>
+
+                    <input type="checkbox" name="terms" value="accepted" required>
+                    I agree to all <a href="#terms">Terms & Conditions</a>
+                    <br>
+                        If you don't have an account
+                    <a href="SignUp.html" target="_blank">SignUp</a> here.<br>
+                    <button type="submit">Login</button>
+                    <button type="reset">Reset</button>
+                </fieldset>
+            </form>
+        </section>
+        <section id="About"></section>
+        <section id="contact-us"></section>
+    </main>
+    <footer>
+        <p>&copy; All rigths reserved 2026.</p>
+        <br>
+        <p></p>
+    </footer>
+    <script src="MovieMax.js"></script>
+</body>
+</html>
